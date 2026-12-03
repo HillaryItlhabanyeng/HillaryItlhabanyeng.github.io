@@ -78,18 +78,30 @@ As a result, I improved my understanding of teamwork, communication, and collabo
 
 ## 4. User Stories and Tasks
 
-**Evidence:** [View User Stories and Tasks Specification (PDF)](USER%20STORIES%20AND%20TASKS%20SPECIFICATION.pdf)
+**Evidence:** 
+![User_Stories_Tasks Screenshot](User_Stories_Tasks_Evidence_Page_1.png)
+![User_Stories_Tasks Screenshot](User_Stories_Tasks_Evidence_Page_2.png)
+![User_Stories_Tasks Screenshot](User_Stories_Tasks_Evidence_Page_3.png)
+![User_Stories_Tasks Screenshot](User_Stories_Tasks_Evidence_Page_4.png)
+![User_Stories_Tasks Screenshot](User_Stories_Tasks_Evidence_Page_5.png)
+![User_Stories_Tasks Screenshot](User_Stories_Tasks_Evidence_Page_6.png)
 
 ### Reflection
-During my internship, I learned the importance of understanding task requirements before starting work. I often relied on guidance from experienced team members to clarify what needed to be done and to improve my understanding of the tasks assigned to me. This helped me approach my responsibilities with a clearer understanding of the expected outcomes.
+**S – Situation**
 
-When working on tasks, I focused on completing the assigned work and breaking some tasks into smaller, more manageable steps. This made it easier to approach unfamiliar technical work systematically and understand the different activities involved in completing a task. Through my involvement in the Informix Monitoring Dashboard, PostgreSQL Database Performance, and Live Fraud Detection System projects, I gained experience working with different technologies and technical requirements.
+During my internship, I worked on different technical tasks involving the Informix Monitoring Dashboard, PostgreSQL Database Performance, and Live Fraud Detection System projects. Some of these tasks involved unfamiliar technologies and requirements, which required me to understand the expected outcomes before starting the work.
 
-To check whether my work was progressing correctly, I reviewed the results and asked experienced team members for guidance when necessary. This taught me that completing a task involves more than simply finishing the work; it is also important to check the outcome and ensure that it meets the requirements.
+**T – Task**
 
-Reflecting on this experience, I have learned that user stories and tasks help organise work into clear, manageable activities. In future projects, I want to improve my ability to understand requirements independently, break down complex tasks more effectively, and verify my work with greater confidence while continuing to seek guidance when needed.
+My responsibility was to understand the requirements of each assigned task, organise the work into manageable activities, complete the required tasks, and ensure that the outcomes met the expected requirements.
 
-[Back to Portfolio Contents](#2-portfolio-contents)
+**A – Action**
+
+I focused on understanding task requirements before beginning the work. When I was unsure about certain aspects, I asked experienced team members for guidance and clarification. I also broke some complex tasks into smaller, manageable steps to make the work easier to approach. As I progressed, I reviewed my work and checked the results to identify whether improvements or corrections were needed.
+
+**R – Result**
+
+As a result, I developed a better understanding of how user stories and tasks help organise work into clear and manageable activities. I also learned the importance of reviewing completed work and confirming that it meets the requirements rather than simply focusing on finishing a task. Going forward, I want to improve my ability to understand requirements independently, break down complex tasks more effectively, and verify my work with greater confidence while continuing to seek guidance when necessary.
 
 ---
 

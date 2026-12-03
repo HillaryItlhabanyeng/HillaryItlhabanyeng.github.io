@@ -50,16 +50,29 @@ and experience during my internship.
 
 ## 3. Agile Team Charter
 
-**Evidence:** [View Agile Team Charter (PDF)](Agile%20Team%20Charter%20HS.pdf)
+**Evidence:** 
+![Agile_Team_Charter Screenshot](Agile_Team_Charter_Evidence_Page_1.png)
+![Agile_Team_Charter Screenshot](Agile_Team_Charter_Evidence_Page_2.png)
+![Agile_Team_Charter Screenshot](Agile_Team_Charter_Evidence_Page_3.png)
+![Agile_Team_Charter Screenshot](Agile_Team_Charter_Evidence_Page_6.png)
+
 
 ### Reflection
-During my internship, I collaborated with a team and received guidance from experienced team members while working on my assigned tasks. I communicated with team members through chat, email, and informal discussions. This helped me understand the importance of communication, teamwork, and seeking clarification when working on unfamiliar tasks.
+**S – Situation**
 
-One of my main challenges was learning new technologies and becoming familiar with different systems. Through my involvement in the Informix Monitoring Dashboard, PostgreSQL Database Performance, and Live Fraud Detection System projects, I gained exposure to different technical environments. The guidance I received from experienced team members helped me improve my understanding and approach unfamiliar tasks with a greater willingness to learn.
+During my internship, I worked collaboratively with a team and received guidance from experienced team members while completing my assigned tasks. Communication took place through chat, email, and informal discussions. I also gained exposure to projects such as the Informix Monitoring Dashboard, PostgreSQL Database Performance, and Live Fraud Detection System.
 
-Reflecting on this experience, I have learned that effective teamwork involves communicating clearly, accepting guidance, and being open to learning from others. Going forward, I want to continue strengthening my technical skills, become more confident when working with unfamiliar technologies, and contribute more effectively to team objectives.
+**T – Task**
 
-[Back to Portfolio Contents](#2-portfolio-contents)
+My responsibility was to work effectively with the team, understand the tasks assigned to me, communicate when I needed assistance, and gradually develop my technical knowledge while contributing towards the team's objectives.
+
+**A – Action**
+
+I communicated with team members through different communication channels, asked questions whenever I needed clarification, and accepted guidance from experienced colleagues. I also took the initiative to learn about unfamiliar technologies and systems by participating in the different projects and learning from the team's feedback and support.
+
+**R – Result**
+
+As a result, I improved my understanding of teamwork, communication, and collaboration in a professional working environment. I also gained exposure to different technical environments and became more comfortable asking for assistance when facing unfamiliar tasks. This experience taught me the importance of continuous learning, teamwork, and being willing to accept guidance. Going forward, I aim to strengthen my technical skills, build confidence when working with unfamiliar technologies, and contribute more independently to team objectives.
 
 ---
 
